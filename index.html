@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>С днём рождения, моё сокровище 💗</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- милый шрифт -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- наш css -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- наш js -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="card">
+      <div class="card-inner">
+        <!-- ЭКРАН 1 -->
+        <div id="screen1" class="screen active">
+          <div class="top-image">
+            <img src="hbd.jpg" alt="Happy birthday" />
+          </div>
+          <h1> Happy birthday 🎂</h1>
+          <p class="pink-text">моё сокровище! (｡・‧̫・｡) ♡</p>
+          <p class="small" style="margin-top:12px;">
+            Нажми на кнопку «Далее»!! (づ｡◕‿‿◕｡)づ
+          </p>
+
+          <div class="buttons">
+            <button class="btn-main" onclick="showScreen('screen2')">
+              Далее!! ♪
+            </button>
+          </div>
+        </div>
+
+        <!-- ЭКРАН 2: вопрос -->
+        <div id="screen2" class="screen">
+          <div class="top-image">
+            <img src="cute.jpg" alt="cute cat" />
+          </div>
+          <p class="pink-text" style="margin-bottom:4px;">
+            откроешь письмо? (՞•ω•՞)
+          </p>
+
+          <div class="top-image" style="width:200px;margin-top:10px;">
+            <!-- конвертик -->
+            <img src="convert.png" alt="конверт" />
+          </div>
+
+          <div class="buttons">
+            <button class="btn-main" onclick="showScreen('screen4')">
+              конечно!! (,,>﹏<,,)♡
+            </button>
+            <button class="btn-secondary" onclick="showScreen('screen3')">
+              нетт (почему!!) ꒰˚ ˃̣̣̥⌓˂̣̣̥ ꒱
+            </button>
+          </div>
+
+          <div class="back-link" onclick="showScreen('screen1')">
+            вернуться назад ˗♡˗
+          </div>
+        </div>
+
+        <!-- ЭКРАН 3: почему? -->
+        <div id="screen3" class="screen">
+          <div class="top-image">
+            <img src="crying.jpg" alt="плачущий зайка" />
+          </div>
+          <p class="pink-text" style="margin-bottom:8px;">
+            почему? милая, подумай ещё!! пожалуйста((
+          </p>
+          <div class="back-link" onclick="showScreen('screen2')">
+            вернуться назад ˗♡˗
+          </div>
+        </div>
+
+        <!-- ЭКРАН 4: письмо -->
+        <div id="screen4" class="screen">
+          <div class="letter-wrapper">
+            <div class="letter-gif">
+              <img
+                src="ily.jpg"
+                alt="I love you"
+              />
+            </div>
+
+            <div class="letter-text">
+              <p>
+                С днём рождения, моя любимая сестра 💕я бы хотел достать для тебя все звёзды с неба, чтобы они освещали твой путь и делали каждый день чуть волшебнее 💗хотела бы развеять все сомнения, которые иногда подкрадываются,
+                и чтобы твои мечты сбывались почти сами собой, даже те, про которые ты боишься вслух сказать 💖желаю тебе столько приятных моментов с классными людьми, чтобы ты смеялась до слёз, 
+                а плохие дни проходили быстро и незаметно 🤗пусть твои кошмары и страхи боятся тебя больше, чем ты их, а решения и контрольные даются легко, будто кто-то тихо подсказывает правильный вариант 
+                💗пусть в жизни встречаются новые горизонты, хобби, места и мечты, которые будут радовать и вдохновлять 💕оставайся такой же тёплой, смелой, милой и невероятной 📝не бойся падать и ошибаться, 
+                потому что даже неприятности делают нас сильнее и мудрее 💋ты уже невероятная, а я горжусь тем, что могу называть тебя своей сестрой 💖с днём рождения, родная 🤗
+              <p style="margin-top:10px;">
+                С любовью, <span class="pink-text">твой человек ♡</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="buttons" style="margin-top:18px;">
+            <button class="btn-ghost" onclick="showScreen('screen2')">
+              ◀︎ вернуться к конвертику
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

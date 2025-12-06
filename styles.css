@@ -1,0 +1,252 @@
+:root {
+    --pink: #ff7aa2;
+    --pink-dark: #ec5e8e;
+    --pink-soft: #ffe3f0;
+    --bg: #ffeaf4;
+    --text-main: #4b2c3b;
+    --text-soft: #a16a86;
+    --card-radius: 26px;
+    --shadow: 0 18px 40px rgba(216, 112, 162, 0.35);
+  }
+  
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    min-height: 100vh;
+    font-family: "Nunito", system-ui, -apple-system, BlinkMacSystemFont,
+      "Segoe UI", sans-serif;
+    background:
+      radial-gradient(circle at top left, #ffd1e4 0, transparent 50%),
+      radial-gradient(circle at bottom right, #ffe2f1 0, transparent 55%),
+      var(--bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: var(--text-main);
+  }
+  
+  .wrapper {
+    width: 100%;
+    max-width: 760px;
+  }
+  
+  .card {
+    background: #fff;
+    border-radius: var(--card-radius);
+    box-shadow: var(--shadow);
+    padding: 28px 26px 26px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("bg.gif");
+    opacity: 0.06;
+    pointer-events: none;
+  }
+  
+  .card-inner {
+    position: relative;
+    z-index: 1;
+  }
+  
+  .top-image {
+    width: 220px;
+    max-width: 80%;
+    margin: 0 auto 18px;
+    border-radius: 14px;
+    overflow: hidden;
+  }
+  
+  .top-image img {
+    width: 100%;
+    display: block;
+  }
+  
+  h1 {
+    font-size: 26px;
+    margin-bottom: 6px;
+  }
+  
+  .pink-text {
+    color: var(--pink-dark);
+    font-weight: 700;
+  }
+  
+  p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+  }
+  
+  .small {
+    font-size: 13px;
+    color: var(--text-soft);
+  }
+  
+  .buttons {
+    margin-top: 22px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  button,
+  .link-btn {
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 11px 26px;
+    border-radius: 999px;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    transition: transform 0.08s ease-out, box-shadow 0.08s ease-out,
+      background 0.15s ease-out;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+  }
+  
+  .btn-main {
+    background: linear-gradient(135deg, var(--pink), var(--pink-dark));
+    color: #fff;
+    box-shadow: 0 10px 25px rgba(236, 94, 142, 0.6);
+  }
+  
+  .btn-main:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 32px rgba(236, 94, 142, 0.7);
+  }
+  
+  .btn-secondary {
+    background: #3b82f6;
+    color: #fff;
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.5);
+  }
+  
+  .btn-secondary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 32px rgba(59, 130, 246, 0.65);
+  }
+  
+  .btn-ghost {
+    background: transparent;
+    color: var(--text-soft);
+    padding-top: 4px;
+    padding-bottom: 4px;
+    box-shadow: none;
+    font-weight: 500;
+  }
+  
+  .btn-ghost:hover {
+    transform: translateY(-1px);
+    text-decoration: underline;
+  }
+  
+  .back-link {
+    margin-top: 18px;
+    font-size: 13px;
+    color: var(--text-soft);
+    cursor: pointer;
+    text-decoration: underline;
+  }
+  
+  .back-link:hover {
+    color: var(--pink-dark);
+  }
+  
+  /* экраны */
+  
+  .screen {
+    display: none;
+  }
+  
+  .screen.active {
+    display: block;
+    animation: fadeIn 0.35s ease-out;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* экран с письмом */
+  
+  
+  .letter-wrapper::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  .letter-wrapper::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  
+  .letter-wrapper::-webkit-scrollbar-thumb {
+    background: var(--pink-soft);
+    border-radius: 999px;
+  }
+  
+  .letter-gif img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;   /* картинка масштабируется красиво */
+    border-radius: 14px;
+  }
+  
+  /* чтобы блок не растягивался */
+  .letter-gif {
+    max-width: 260px;
+    width: 100%;
+    margin: 0 auto 14px;
+    border-radius: 14px;
+    overflow: hidden;
+  }
+  
+  /* предотвращает вылазание картинки влево/вправо */
+  .letter-wrapper {
+    text-align: center;   /* картинка будет по центру */
+    padding: 10px;
+  }
+  .letter-text p {
+    margin-bottom: 10px;
+  }
+  
+  /* адаптив */
+  
+  @media (max-width: 600px) {
+    .card {
+      padding: 22px 18px 20px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+    p {
+      font-size: 14px;
+    }
+    button,
+    .link-btn {
+      width: 100%;
+    }
+  }
+  
